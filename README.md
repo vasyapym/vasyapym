@@ -1,5 +1,3 @@
-Check out my [digital card, I guess.](https://vasyapym.onrender.com/)
-
 - [hermitage-3d](https://hermitage-3d.pages.dev) - the Winter Palace (Hermitage) in three.js. May need a VPN for RU (Cloudflare).
 
 - [quiet-index](https://github.com/vasyapym/quiet-index) - obsidian notes, indexed by meaning. Local model in Postgres.
