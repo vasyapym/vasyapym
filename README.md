@@ -13,5 +13,3 @@ Check out my [digital card, I guess.](https://vasyapym.onrender.com/)
 > small machines w/ buttons & bugs
 
 Live at [vasyapym.github.io](https://vasyapym.github.io).
-
-[Waste of Tokens](https://vasyapym.github.io/projects/practice-map/) (an archive for AI outputs) · [Cat Runner](https://vasyapym.github.io/projects/kitty-run/) (equal parts Hello Kitty and Dark Souls), etc.
