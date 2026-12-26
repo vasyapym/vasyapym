@@ -1,10 +1,10 @@
-- [hermitage-3d](https://hermitage-3d.pages.dev) - the Winter Palace (Hermitage) in three.js. May need a VPN for RU (Cloudflare).
+[hermitage-3d](https://hermitage-3d.pages.dev) - the Winter Palace (Hermitage) in three.js. May need a VPN for RU (Cloudflare).
 
-- [quiet-index](https://github.com/vasyapym/quiet-index) - obsidian notes, indexed by meaning. Local model in Postgres.
+[quiet-index](https://github.com/vasyapym/quiet-index) - obsidian notes, indexed by meaning. Local model in Postgres.
 
-- [/orchestrate](https://github.com/vasyapym/orchestrate) - skill for smaller models.
+[/orchestrate](https://github.com/vasyapym/orchestrate) - skill for smaller models.
 
-- [cinedigest](https://vasyapym.github.io/cinedigest/) - кино вечером в СПб.
+[cinedigest](https://vasyapym.github.io/cinedigest/) - кино вечером в СПб.
 
 # vasyapym.github.io
 
