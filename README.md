@@ -6,12 +6,10 @@ Check out my [digital card, I guess.](https://vasyapym.onrender.com/)
 
 - [/orchestrate](https://github.com/vasyapym/orchestrate) - skill for smaller models.
 
-- [cinedigest](https://vasyapym.github.io/cinedigest/) - кино вечером в СПб.
-
 # vasyapym.github.io
 
 > small machines w/ buttons & bugs
 
 Live at [vasyapym.github.io](https://vasyapym.github.io).
 
-[Waste of Tokens](https://vasyapym.github.io/projects/practice-map/) (an archive for AI outputs).
+[Waste of Tokens](https://vasyapym.github.io/projects/practice-map/) (an archive for AI outputs) · [Cinedigest](https://vasyapym.github.io/cinedigest/) (films to attend in St Petersburg).
